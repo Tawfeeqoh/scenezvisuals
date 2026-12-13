@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://steel-visuals.vercel.app/sitemap.xml
