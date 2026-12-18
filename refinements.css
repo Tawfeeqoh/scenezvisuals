@@ -34,3 +34,17 @@ header .brand{display:flex;align-items:center;width:106px;height:76px;font-size:
 @media(max-width:700px){header .brand{width:94px;height:65px}.site-footer{padding:55px var(--m) calc(24px + env(safe-area-inset-bottom,0px))}.footer-arrival{grid-template-columns:1fr 92px;gap:12px;align-items:center;padding-bottom:45px}.footer-title{font-size:12.8vw;line-height:1;letter-spacing:-.06em}.footer-kicker{font-size:9px;letter-spacing:.1em;margin-bottom:20px}.footer-print{width:90px;padding:5px 5px 0;transform:rotate(6deg)}.footer-print>span{font-size:7px;line-height:1.3;padding:8px 0}.footer-details{grid-template-columns:1fr;gap:32px;padding:35px 0}.footer-identity{grid-row:auto;display:grid;grid-template-columns:120px 1fr;gap:12px 25px;align-items:center}.footer-logo{width:104px;margin-top:0}.footer-identity>p{font-size:13px;margin:0}.footer-social{grid-column:1/-1;margin-top:4px}.footer-social a{width:44px;height:44px}.footer-location .footer-kicker,.footer-contact .footer-kicker{margin-bottom:15px}.footer-location address{font-size:15px;line-height:1.65}.footer-phone{font-size:27px}.footer-email{font-size:14px}.footer-book{font-size:14px;margin-top:4px}.footer-floor nav{gap:2px 22px}.footer-floor a,.footer-floor button{font-size:12px}.footer-floor>span{margin-top:20px;font-size:11px}.footer-map{margin-top:5px}}
 @media(max-width:360px){.footer-arrival{grid-template-columns:1fr 76px}.footer-print{width:76px}.footer-title{font-size:12.4vw}}
 @media(prefers-reduced-motion:reduce){.footer-social a,.footer-print{transition:none}.footer-print:hover{transform:rotate(5deg)}}
+
+/* NDPA privacy page and enquiry consent, December 2026. */
+.contact label.consent-check{display:flex;align-items:flex-start;gap:12px;font-size:14px;line-height:1.55;margin:0 0 30px;cursor:pointer;max-width:560px}
+.contact label.consent-check input[type=checkbox]{display:block;width:20px;height:20px;flex:0 0 20px;margin:2px 0 0;padding:0;accent-color:#122d34;cursor:pointer}
+.contact label.consent-check a{text-decoration:underline;text-underline-offset:3px}
+.privacy-copy{padding:0 var(--m) 110px;max-width:980px}
+.privacy-copy h2{font-size:clamp(30px,3.6vw,48px);letter-spacing:-.04em;margin:56px 0 18px}
+.privacy-copy h2:first-child{margin-top:0}
+.privacy-copy p,.privacy-copy li{font-size:17px;line-height:1.7;color:#2c3f42;max-width:760px}
+.privacy-copy p{margin:0 0 16px}
+.privacy-copy ul{margin:0 0 16px;padding-left:22px}
+.privacy-copy li{margin-bottom:8px}
+.privacy-copy a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+@media(max-width:700px){.privacy-copy{padding-bottom:75px}.privacy-copy h2{font-size:30px;margin-top:44px}.privacy-copy p,.privacy-copy li{font-size:16px}}
